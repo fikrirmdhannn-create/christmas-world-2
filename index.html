@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07130e">
+  <meta name="description" content="Christmas World - Dunia kecil milik ZEXS.">
+  <title>CHRISTMAS WORLD | ZEXS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <video id="mainBackgroundVideo" class="main-background-video" autoplay muted loop playsinline>
+    <source src="videos/video-utama.mp4" type="video/mp4">
+  </video>
+
+  <div class="background-overlay"></div>
+  <div id="snow-container"></div>
+  <div id="sparkle-container"></div>
+
+  <div class="christmas-lights">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- WELCOME -->
+  <section id="welcome" class="welcome">
+    <div class="welcome-decoration">❄</div>
+    <p class="welcome-small">A LITTLE WORLD OF CHRISTMAS</p>
+    <h1>Christmas World</h1>
+    <p class="welcome-description">
+      Di antara dinginnya malam dan cahaya musim dingin,
+      selalu ada cerita kecil yang layak dikenang.
+    </p>
+    <div class="welcome-divider">✦ ❄ ✦</div>
+    <button id="enterBtn" class="christmas-button">Masuki Dunia Ini</button>
+    <p class="welcome-footer">Made with imagination by ZEXS</p>
+  </section>
+
+  <!-- WEBSITE UTAMA -->
+  <main id="mainSite" class="hidden">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <a href="#home" class="logo">ZEXS<span>.</span></a>
+      <div class="nav-links">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#lawliet">Lawliet</a>
+        <a href="#mio">Galeri</a>
+        <a href="#universe">Alam Semesta</a>
+        <a href="#philosophy">Filosofi</a>
+      </div>
+    </nav>
+
+    <button id="mainSoundToggle" class="sound-button">
+      🔇 Aktifkan Suara
+    </button>
+
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <p class="section-label">✦ CHRISTMAS EDITION ✦</p>
+        <h1>Selamat Datang<br>di <span>Dunia Kecilku</span></h1>
+        <p>
+          Sebuah tempat untuk menyimpan kenangan,
+          menikmati keindahan, dan menjelajahi
+          hal-hal sederhana yang membuat hidup menarik.
+        </p>
+        <a href="#about" class="christmas-button">Jelajahi Dunia Ini</a>
+      </div>
+      <div class="hero-bottom">
+        <span>SCROLL UNTUK MENJELAJAHI</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="about" class="section about-section">
+      <div class="section-heading reveal">
+        <p class="section-label">A SMALL INTRODUCTION</p>
+        <h2>Tentang Dunia Ini</h2>
+        <p>Tidak semua hal harus besar untuk menjadi berarti.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-icon">🎄</div>
+        <h3>Sebuah Ruang Kecil</h3>
+        <p>
+          Christmas World adalah ruang kecil untuk menyimpan berbagai hal
+          yang kusukai. Mulai dari gambar, video, pemikiran, hingga hal-hal
+          sederhana yang sering terlupakan oleh waktu.
+        </p>
+        <p>
+          Tidak perlu sempurna. Cukup menjadi tempat yang menyenangkan untuk dikunjungi.
+        </p>
+      </div>
+    </section>
+
+    <!-- LAWLIET -->
+    <section id="lawliet" class="section">
+      <div class="section-heading reveal">
+        <p class="section-label">A CHARACTER TO REMEMBER</p>
+        <h2>Lawliet</h2>
+        <p>Kecerdasan, ketenangan, dan cara berpikir yang berbeda.</p>
+      </div>
+
+      <div class="character-card reveal">
+        <div class="character-image">
+          <img src="img/lawliet.jpg" alt="Lawliet">
+        </div>
+        <div class="character-info">
+          <span class="character-tag">DETECTIVE</span>
+          <h3>L Lawliet</h3>
+          <p>
+            Seorang detektif dengan kemampuan analisis yang luar biasa.
+            Ia mengajarkan bahwa berpikir kritis terkadang lebih penting
+            daripada sekadar menerima sesuatu begitu saja.
+          </p>
+          <p class="character-quote">
+            "Jangan berhenti mempertanyakan sesuatu hanya karena semua orang menerimanya."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI MIO -->
+    <section id="mio" class="section">
+      <div class="section-heading reveal">
+        <p class="section-label">A COLLECTION OF MEMORIES</p>
+        <h2>Galeri Mio</h2>
+        <p>Kumpulan gambar yang tersimpan di dunia kecil ini.</p>
+      </div>
+
+      <div class="gallery reveal">
+        <div class="gallery-item"><img src="img/mio1.jpg" alt="Mio 1"><span>Memory 01</span></div>
+        <div class="gallery-item"><img src="img/mio2.jpg" alt="Mio 2"><span>Memory 02</span></div>
+        <div class="gallery-item"><img src="img/mio3.jpg" alt="Mio 3"><span>Memory 03</span></div>
+        <div class="gallery-item"><img src="img/mio4.jpg" alt="Mio 4"><span>Memory 04</span></div>
+        <div class="gallery-item"><img src="img/mio5.jpg" alt="Mio 5"><span>Memory 05</span></div>
+        <div class="gallery-item"><img src="img/mio6.jpg" alt="Mio 6"><span>Memory 06</span></div>
+        <div class="gallery-item"><img src="img/mio7.jpg" alt="Mio 7"><span>Memory 07</span></div>
+        <div class="gallery-item"><img src="img/mio8.jpg" alt="Mio 8"><span>Memory 08</span></div>
+      </div>
+
+      <p class="gallery-hint">✦ Klik gambar untuk melihat lebih dekat ✦</p>
+    </section>
+
+    <!-- RANDOM -->
+    <section id="random" class="section">
+      <div class="section-heading reveal">
+        <p class="section-label">SOMETHING RANDOM</p>
+        <h2>Sudut Acak</h2>
+        <p>Karena terkadang hal menarik muncul dari sesuatu yang tidak direncanakan.</p>
+      </div>
+
+      <div class="random-card reveal">
+        <img src="img/random.jpg" alt="Gambar random">
+        <div class="random-info">
+          <h3>Hal Sederhana</h3>
+          <p>Tidak semua hal membutuhkan alasan. Beberapa hal cukup dinikmati.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JELAJAH ALAM SEMESTA -->
+    <section id="universe" class="section universe-section">
+
+      <div class="section-heading reveal">
+        <p class="section-label">THE MYSTERY OF COSMOS</p>
+        <h2>Jelajah Alam Semesta</h2>
+        <p>
+          Dari awal mula alam semesta hingga planet tempat kita tinggal.
+          Pilih materi untuk mulai menjelajah.
+        </p>
+      </div>
+
+      <div class="universe-grid">
+
+        <!-- BIG BANG -->
+        <article class="universe-card reveal">
+          <div class="universe-image">
+            <img src="img/teori1.jpg" alt="Ilustrasi Teori Big Bang" loading="lazy">
+            <span class="universe-number">01</span>
+          </div>
+
+          <div class="universe-content">
+            <span class="universe-category">KOSMOLOGI</span>
+            <h3>Teori Big Bang</h3>
+            <p class="universe-summary">Bagaimana alam semesta bermula?</p>
+
+            <button class="theory-button" aria-expanded="false">
+              <span>Buka Materi</span><span class="theory-icon">＋</span>
+            </button>
+
+            <div class="theory-detail">
+              <div class="theory-detail-inner">
+                <h4>Awal Mula Alam Semesta</h4>
+                <p>
+                  Teori Big Bang menjelaskan bahwa alam semesta berkembang
+                  dari keadaan yang sangat panas dan padat sekitar 13,8 miliar
+                  tahun lalu. Sejak saat itu, ruang terus mengembang dan alam
+                  semesta mengalami perubahan hingga membentuk galaksi,
+                  bintang, dan planet.
+                </p>
+
+                <h4>Apa yang Terjadi?</h4>
+                <p>
+                  Pada masa awal, alam semesta sangat panas dan padat.
+                  Ketika mengembang, alam semesta mendingin. Partikel-partikel
+                  kemudian membentuk atom, lalu gravitasi membantu membentuk
+                  bintang dan galaksi.
+                </p>
+
+                <h4>Bukti yang Mendukung</h4>
+                <ul>
+                  <li>Alam semesta terus mengembang.</li>
+                  <li>Adanya radiasi latar gelombang mikro kosmik.</li>
+                  <li>Kelimpahan unsur ringan seperti hidrogen dan helium.</li>
+                </ul>
+
+                <div class="theory-fact">
+                  <strong>Fakta menarik</strong>
+                  Big Bang bukan ledakan di dalam ruang kosong.
+                  Teori ini menjelaskan pengembangan ruang itu sendiri.
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- GALAKSI DAN BINTANG -->
+        <article class="universe-card reveal">
+          <div class="universe-image">
+            <img src="img/teori2.jpg" alt="Ilustrasi galaksi dan bintang" loading="lazy">
+            <span class="universe-number">02</span>
+          </div>
+
+          <div class="universe-content">
+            <span class="universe-category">OBJEK ASTRONOMI</span>
+            <h3>Galaksi dan Bintang</h3>
+            <p class="universe-summary">Kumpulan bintang dan cahaya kosmik.</p>
+
+            <button class="theory-button" aria-expanded="false">
+              <span>Buka Materi</span><span class="theory-icon">＋</span>
+            </button>
+
+            <div class="theory-detail">
+              <div class="theory-detail-inner">
+                <h4>Apa Itu Galaksi?</h4>
+                <p>
+                  Galaksi adalah kumpulan besar bintang, gas, debu, dan
+                  materi gelap yang terikat oleh gravitasi. Bumi berada
+                  di Galaksi Bima Sakti, salah satu dari sangat banyak
+                  galaksi di alam semesta.
+                </p>
+
+                <h4>Bagaimana Bintang Terbentuk?</h4>
+                <p>
+                  Bintang terbentuk dari awan gas dan debu yang runtuh
+                  akibat gravitasi. Ketika bagian pusatnya menjadi cukup
+                  panas dan padat, reaksi fusi nuklir dapat dimulai.
+                  Proses inilah yang membuat bintang memancarkan energi
+                  dan cahaya.
+                </p>
+
+                <h4>Bentuk Galaksi</h4>
+                <ul>
+                  <li>Spiral: memiliki lengan yang melengkung.</li>
+                  <li>Elips: berbentuk bulat hingga lonjong.</li>
+                  <li>Tidak beraturan: tidak memiliki bentuk yang jelas.</li>
+                </ul>
+
+                <div class="theory-fact">
+                  <strong>Fakta menarik</strong>
+                  Matahari adalah sebuah bintang yang berada di dalam
+                  Galaksi Bima Sakti.
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TATA SURYA -->
+        <article class="universe-card reveal">
+          <div class="universe-image">
+            <img src="img/teori3.jpg" alt="Ilustrasi Tata Surya" loading="lazy">
+            <span class="universe-number">03</span>
+          </div>
+
+          <div class="universe-content">
+            <span class="universe-category">SISTEM PLANET</span>
+            <h3>Tata Surya</h3>
+            <p class="universe-summary">Mengenal Matahari dan delapan planet.</p>
+
+            <button class="theory-button" aria-expanded="false">
+              <span>Buka Materi</span><span class="theory-icon">＋</span>
+            </button>
+
+            <div class="theory-detail">
+              <div class="theory-detail-inner">
+                <h4>Apa Itu Tata Surya?</h4>
+                <p>
+                  Tata Surya adalah sistem benda langit yang terikat
+                  oleh gravitasi Matahari. Di dalamnya terdapat delapan
+                  planet, satelit alami, asteroid, komet, dan berbagai
+                  benda langit lainnya.
+                </p>
+
+                <h4>Delapan Planet</h4>
+                <ul>
+                  <li>Merkurius: planet terdekat dari Matahari.</li>
+                  <li>Venus: memiliki atmosfer sangat panas.</li>
+                  <li>Bumi: tempat kehidupan yang kita kenal.</li>
+                  <li>Mars: dikenal sebagai Planet Merah.</li>
+                  <li>Jupiter: planet terbesar di Tata Surya.</li>
+                  <li>Saturnus: terkenal dengan sistem cincinnya.</li>
+                  <li>Uranus: memiliki sumbu rotasi yang sangat miring.</li>
+                  <li>Neptunus: planet terjauh dari Matahari.</li>
+                </ul>
+
+                <h4>Bagaimana Planet Bergerak?</h4>
+                <p>
+                  Planet bergerak mengelilingi Matahari pada lintasan
+                  yang disebut orbit. Gravitasi Matahari berperan penting
+                  dalam menjaga planet tetap berada dalam sistem Tata Surya.
+                </p>
+
+                <div class="theory-fact">
+                  <strong>Fakta menarik</strong>
+                  Tata Surya hanyalah bagian kecil dari Galaksi Bima Sakti.
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="universe-note reveal">
+        ✦ Alam semesta masih menyimpan banyak misteri yang belum terpecahkan. ✦
+      </p>
+    </section>
+
+    <!-- FILOSOFI -->
+    <section id="philosophy" class="section">
+      <div class="section-heading reveal">
+        <p class="section-label">THOUGHTS & WISDOM</p>
+        <h2>Ruang Filosofi</h2>
+        <p>Sedikit pemikiran dari para filsuf tentang kehidupan.</p>
+      </div>
+
+      <div class="quote-grid">
+        <article class="quote-card reveal">
+          <span>01</span>
+          <p>"The unexamined life is not worth living."</p>
+          <h3>Socrates</h3>
+          <small>Hidup yang tidak pernah diperiksa dan dipertanyakan tidak layak dijalani.</small>
+        </article>
+
+        <article class="quote-card reveal">
+          <span>02</span>
+          <p>"You have power over your mind, not outside events."</p>
+          <h3>Marcus Aurelius</h3>
+          <small>Kamu memiliki kendali atas pikiranmu, bukan atas semua kejadian di luar dirimu.</small>
+        </article>
+
+        <article class="quote-card reveal">
+          <span>03</span>
+          <p>"He who has a why to live can bear almost any how."</p>
+          <h3>Friedrich Nietzsche</h3>
+          <small>Seseorang yang memiliki alasan untuk hidup mampu menghadapi banyak kesulitan.</small>
+        </article>
+
+        <article class="quote-card reveal">
+          <span>04</span>
+          <p>"Knowing yourself is the beginning of all wisdom."</p>
+          <h3>Aristotle</h3>
+          <small>Mengenal diri sendiri adalah awal dari segala kebijaksanaan.</small>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIDEO ANIME -->
+    <section id="anime" class="section">
+      <div class="section-heading reveal">
+        <p class="section-label">ANIMATION CORNER</p>
+        <h2>Video Corner</h2>
+        <p>Sebuah potongan visual untuk dinikmati.</p>
+      </div>
+
+      <div class="anime-card reveal">
+        <video id="animeVideo" controls playsinline>
+          <source src="videos/video-anime.mp4" type="video/mp4">
+        </video>
+        <p>Video pilihan dari koleksi pribadi.</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-decoration">❄ ✦ 🎄 ✦ ❄</div>
+      <h2>Christmas World</h2>
+      <p>Dunia kecil, cerita tanpa akhir.</p>
+      <p class="copyright">© <span id="year"></span> ZEXS. Dibuat dengan imajinasi.</p>
+      <a href="#home" class="back-top">Kembali ke Atas ↑</a>
+    </footer>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <button id="closeLightbox" class="close-lightbox">✕</button>
+    <button id="prevImage" class="lightbox-arrow prev">‹</button>
+    <img id="lightboxImg" src="" alt="Gambar diperbesar">
+    <button id="nextImage" class="lightbox-arrow next">›</button>
+    <p id="lightboxCounter" class="lightbox-counter"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
